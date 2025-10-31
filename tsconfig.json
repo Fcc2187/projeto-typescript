@@ -4,13 +4,13 @@
         "module": "NodeNext",
         "lib": ["ESNext"],
         "moduleResolution": "nodenext",
-        "outDir": "projeto-typescript/build",
-        "rootDir": "projeto-typescript/src",
+        "outDir": "build",
+        "rootDir": "src",
         "strict": true,
         "esModuleInterop": true,
         "forceConsistentCasingInFileNames": true,
         "skipLibCheck": true
     },
-    "include": ["projeto-typescript/src"],
+    "include": ["src"],
     "exclude": ["node_modules"]
 }
