@@ -1,16 +1,21 @@
 {
-    "compilerOptions": {
-        "target": "EsNext",
-        "module": "NodeNext",
-        "lib": ["ESNext"],
-        "moduleResolution": "nodenext",
-        "outDir": "build",
-        "rootDir": "src",
-        "strict": true,
-        "esModuleInterop": true,
-        "forceConsistentCasingInFileNames": true,
-        "skipLibCheck": true
-    },
-    "include": ["src"],
-    "exclude": ["node_modules"]
+  "compilerOptions": {
+    "ignoreDeprecations": "6.0",
+    "target": "EsNext",
+    "module": "NodeNext",
+    "lib": ["ESNext"],
+    "moduleResolution": "nodenext",
+    "outDir": "build",
+    "rootDir": "src",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "baseUrl": "./src",
+    "paths": {
+      "#settings/*": ["settings/*"],
+      "#functions/*": ["functions/*"],    }
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
 }
