@@ -14,7 +14,12 @@
     "baseUrl": "./src",
     "paths": {
       "#settings/*": ["settings/*"],
-      "#functions/*": ["functions/*"],    }
+      "#database/*": ["database/index.ts"],
+      "#functions/*": ["functions/*"],
+      "#schemas/*": ["database/schemas/*"],
+      "#services/*": ["services/*"],
+      "#controllers/*": ["controllers/*"]
+    }
   },
   "include": ["src"],
   "exclude": ["node_modules"]
